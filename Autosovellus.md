@@ -1,0 +1,1 @@
+Autosovellus on tarkoitettu opiskelijoiden ja opettajien käyttöön. Opiskelijat näkevät sovelluksessa vain autojen sijainnin ja onko auto vapaana vai varattu. Opettajat näkevät autojen sijainnin ja mikä on ajon tarkoitus. He näkevät myös onko auto vapaana vai varattu. Opettajat näkee myös ajopäiväkirjan kaikista ajoista.
