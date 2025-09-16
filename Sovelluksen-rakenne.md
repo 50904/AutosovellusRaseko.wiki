@@ -22,3 +22,15 @@ postgres-tools | Tietokantaan liittyvät operaatitot
 Projektia varten on luotu seuraava hakemistorakenne:
 
 <img width="305" height="698" alt="image" src="https://github.com/user-attachments/assets/7c981722-94b4-4a44-8df6-990ce435ae78" />
+
+## Juurihakemisto
+Projektin juurihakemistossa on pääohjelma `app.js` sekä itse tehdyt kirjastot sekä ulkoisten kirjastojen lataamiseen tarvittavat tiedostot. Tiedostojen nimet ja käyttötarkoitukset ilmenevät seuraavasta taulukosta.
+
+| Tiedosto | Käyttötarkoitus |
+|---|---|
+`app.js` | Varsinainen Express-sovellus, projektin pääohjelma
+postgres-tools.js | Moduuli tietokantaoperaatioiden suorittamiseen
+`settings.json` | Sovelluksen asetukset 
+`package.json` | Sovelluksen tiedot ja riippuvuudet
+`package-lock.json` | Tarkennetut riippuvuudet
+`.gitignore` | Estää node.js:n roskatiedostojen päivitykset etärepositoriion
