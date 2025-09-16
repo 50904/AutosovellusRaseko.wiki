@@ -21,4 +21,4 @@ postgres-tools | Tietokantaan liittyvät operaatitot
 # Projektin hakemistorakenne
 Projektia varten on luotu seuraava hakemistorakenne:
 
-https://github.com/50904/AutosovellusRaseko/blob/main/docs/pictures/Kansiorakenne.png
+![Kansiorakenne](https://github.com/50904/AutosovellusRaseko/blob/main/docs/pictures/Kansiorakenne.png)
