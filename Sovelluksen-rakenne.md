@@ -29,7 +29,7 @@ Projektin juurihakemistossa on pääohjelma `app.js` sekä itse tehdyt kirjastot
 | Tiedosto | Käyttötarkoitus |
 |---|---|
 `app.js` | Varsinainen Express-sovellus, projektin pääohjelma
-postgres-tools.js | Moduuli tietokantaoperaatioiden suorittamiseen
+`postgres-tools.js` | Moduuli tietokantaoperaatioiden suorittamiseen
 `settings.json` | Sovelluksen asetukset 
 `package.json` | Sovelluksen tiedot ja riippuvuudet
 `package-lock.json` | Tarkennetut riippuvuudet
