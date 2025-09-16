@@ -34,3 +34,12 @@ Projektin juurihakemistossa on pääohjelma `app.js` sekä itse tehdyt kirjastot
 `package.json` | Sovelluksen tiedot ja riippuvuudet
 `package-lock.json` | Tarkennetut riippuvuudet
 `.gitignore` | Estää node.js:n roskatiedostojen päivitykset etärepositoriion
+
+## Public
+Hakemistosta löytyvät alihakemistot sivujen staattisille elementeille, kuten **css**-tiedostoille, kuville, kuvakkeille ja selainpään javascript-koodille.
+
+## Views 
+Hakemistossa sijaitsevat **handlebars**-sivupohjat kullekkin sivuston sivulle. Sivupohjissa on sivun `body`-osan elementit. `head`-elementin sisältö on määritelty tiedostossa `main.handlebars` ja se on tallennettu alihakemistoon `layouts`.
+
+## docs
+Hakemisto on tarkoitettu sovelluksen dokumenttien säilyttämiseen. Wiki-sivujen kuvat löytyvät alihakemistosta `pictures`.
