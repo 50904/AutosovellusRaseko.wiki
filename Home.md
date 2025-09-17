@@ -12,4 +12,4 @@ https://github.com/TiViOpetus/Autolainaus_Asiakas
 
 # Esimerkkejä ja ohjeita
 
-![Tiivistelmä javascript-ohjelmoinnista](https://github.com/MikaVainio/PostgreSQL-WEB-API/wiki/1.-JavaScript)
+[Tiivistelmä javascript-ohjelmoinnista](https://github.com/MikaVainio/PostgreSQL-WEB-API/wiki/1.-JavaScript)
