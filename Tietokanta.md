@@ -12,7 +12,7 @@ Kättäjältä `websovellus` on seuraavat oikeudet tietokantaobjekteihin:
 kaikki tietokannat | tietokanta | login
 ajossa | näkymä | select, reference (rx)
 vapaana | näkymä | select, reference (rx)
-ajopaivakirja | select, reference (rx)
+ajopaivakirja | näkymä | select, reference (rx)
 autoittain | näkymä | select, reference (rx)
 
 Muihin tietokantaobjekteihin `websovellus`-roolilla ei ole oikeuksia.
