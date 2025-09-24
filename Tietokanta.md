@@ -16,4 +16,5 @@ ajopaivakirja | näkymä | select, reference (rx)
 autoittain | näkymä | select, reference (rx)
 autojen_tila | näkymä | select, reference (rx)
 
+
 Muihin tietokantaobjekteihin `websovellus`-roolilla ei ole oikeuksia.
