@@ -1,4 +1,4 @@
-# Postgresaql-palvelin
+# Postgresql-palvelin
 Palvelimen asetukset ovat seuraavat:
 
 ```sql
