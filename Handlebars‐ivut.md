@@ -5,5 +5,5 @@ Sovelluksen sivut on tallennettu `view`-hakemistoon. Sivuissa on HTML-dokumentin
 | Sivu | Tarkoitus | Dynaamisen datan avaimet |
 |---|---|---|
 `/` | Aloitussivu: kirjautuminen | `username`, `password`
-`/`vehicles` | Luettelo ajoneuvoista ja niiden tila | tulosjoukko: `vehicleList`, sarakkeet: `rekisterinumero`, `merkki`, `malli`,
+`/vehicles` | Luettelo ajoneuvoista ja niiden tila | tulosjoukko: `vehicleList`, sarakkeet: `rekisterinumero`, `merkki`, `malli`,
 `malli`, paikkoja`, `automaatti` ja `status`
