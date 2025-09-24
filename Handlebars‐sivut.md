@@ -7,4 +7,4 @@ Sovelluksen sivut on tallennettu `view`-hakemistoon. Sivuissa on HTML-dokumentin
 `/` | Aloitussivu: kirjautuminen | `username`, `password`
 `/vehicles` | Luettelo ajoneuvoista ja niiden tila | Tulosjoukko: `vehicleList`, Sarakkeet: `rekisterinumero`, `merkki`, `malli`, `paikkoja`, `automaatti` ja `status`.
 `/vehicleDetail` | Yksittäisen ajossa olevan auton tiedot | Sarakkeet: `rekisterinumero`, `kuljettaja`, `tarkoitus`,`lähto`.
-`/diary` | Kaikkien autojen ajopäiväkirjat yhdessä taulukossa | Tulosjoukko: `diaryData`. Sarakkeet ks.[tietokanta dokumentaatio](url)
+`/diary` | Kaikkien autojen ajopäiväkirjat yhdessä taulukossa | Tulosjoukko: `diaryData`. Sarakkeet ks.[tietokantadokumentaatio](url)
