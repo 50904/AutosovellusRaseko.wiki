@@ -59,33 +59,26 @@ describe('a string to describe the module to be tested', () => {
 Silloin kun testataan funktioita tai metodeja, joissa ei ole käytetty callback-funktioita, promise- tai async-await-rakenteita, testin kirjoittaminen on suoraviivaista:
 
 ```javascript
+// A test code for funktion named someFunction from module importedModule
+  test('testing someFunction', () => {
+   
+        // Call the funktion and check if returned results are correct
+            importedModule.someFunction(parameters)toBe(expectedValue);
+        });
+    })
 
 ```
 ## Asynkronisen koodin testaaminen
-Seuraavassa esimerkissä testataan postgres-tools-moduulin asynkronista funktiota:
+Seuraavassa esimerkissä testataan asynkronista funktiota:
 
 ```javascript
-// 2nd test for runQueryWithValues function
-  test('runQueryWithValues', () => {
-    let query = {
-            text: 'SELECT * FROM jest_test WHERE id = $1',
-            values: [2]
-        };
-
-        // Define the properties of an object to compare against
-        let correctResultSet = {
-            id: 2,
-            nimi: 'Calle Keckelberg',
-            palkka: 7650,
-            koodari: false,
-            aikaleima: '2025-09-29T08:19:08.101Z'
-        };
-        // Run the query and wait for the results
-            pgTools.selectQuery(query).then((resultset) => {
-        
-                // Because rows are objects use toEqual for comparison: properties
-                // are the same, but objects are different objects
-                expect(resultset.rows[0]).toEqual(correctResultSet);
+// A test code for async funktion named someFunction from module importedModule
+  test('testing someFunction', () => {
+   
+        // Call the funktion and wait for the results
+            importedModule.someFunction(parameters).then((returnValue) => {
+                expect(returnValue).toEqual(expectedValue);
         });
     })
+
 ```
