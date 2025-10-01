@@ -32,3 +32,28 @@ const pgTools = require('./postgres-tools');
 >:warning: vaikka testattava moduuli on samassa hakemistossa testaustiedoston kanssa sen polku pitää määritellä.
 Täsät syystä projektin juuressa olevien moduulien eteen pitää muistaa lisätä `./` Huomaa Unix-tyyppinen hakemistoerotin.
 
+## Useamman testin sijoittaminen samaan tiedostoon
+Jos halutaan suorittaa useampia testejä yhdessä testaustiedostossa, testit on sijoitettava `describe`-funktion sisälle:
+
+```javascript
+// Container function to include serveral test functions
+describe('a string to describe the module to be tested', () => {
+
+    // 1st test for an object or funktion in the module
+    test('a string to identify funktion etc to be tested', () => {
+
+    ...
+
+    });
+
+// 2st test for another object or funktion in the module
+   test('a string to identify funktion etc to be tested', () => {
+
+    ...
+
+    });
+})
+
+
+```
+
