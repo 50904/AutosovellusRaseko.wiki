@@ -30,7 +30,7 @@ Testitiedostossa tuodaan testattava tiedosto `require`-komennolla:
 const pgTools = require('./postgres-tools');
 ```
 >:warning: vaikka testattava moduuli on samassa hakemistossa testaustiedoston kanssa sen polku pitää määritellä.
-Täsät syystä projektin juuressa olevien moduulien eteen pitää muistaa lisätä `./` Huomaa Unix-tyyppinen hakemistoerotin.
+Tästä syystä projektin juuressa olevien moduulien eteen pitää muistaa lisätä `./` Huomaa Unix-tyyppinen hakemistoerotin.
 
 ## Useamman testin sijoittaminen samaan tiedostoon
 Jos halutaan suorittaa useampia testejä yhdessä testaustiedostossa, testit on sijoitettava `describe`-funktion sisälle:
