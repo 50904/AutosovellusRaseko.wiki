@@ -10,6 +10,10 @@ Visual Studio Codea varten on useita eri laajennuksia, jotka mahdollistavat auto
 
 ![Jest-laajennus](https://github.com/50904/AutosovellusRaseko/blob/development/docs/Pictures/JestTestausVSCode.png)
 
+# Testien kirjoittaminen
+Testit kirjoitetaan testitedostoihin . Perinteisesti Jest-kirjastossa on tehty oma teksti kullekkin testattavalle luokalle tai funktioille. Nykyisin kirjasto mahdollistaa useamman testin tallentamisen samaan testitiedostoon. Jotta testaussovellukset löytyvät testit, ne on nimettävä oikealla tavalla
 Testien tila näkyy myös ikkunan alareunan tilarivillä.
 
+
 ![Jest-laajennuksen statustiedot](https://github.com/50904/AutosovellusRaseko/blob/development/docs/Pictures/JestTestResults.png)
+
