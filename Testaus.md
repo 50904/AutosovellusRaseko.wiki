@@ -23,4 +23,12 @@ Testausta varten moduulin luokat ja funktiot on julkaistava. Tämä tehdään mo
 // TODO: Export all functions and the pool itself. Jest needs the pool to run tests
 module.exports = {pool, insertQuery, selectQuery, getFreeVehicles, getVehiclesInUse, getVehicleDetails, getVehicleDetails2, getDiary, runQueryWithValues, getLocationByReg, getVehicleData};
 ```
+Testitiedostossa tuodaan testattava tiedosto `require`-komennolla:
+
+```javascript
+// Custom module to make queries from PostgreSQL databases
+const pgTools = require('./postgres-tools');
+```
+>:warning: vaikka testattava moduuli on samassa hakemistossa testaustiedoston kanssa sen polku pitää määritellä.
+Täsät syystä projektin juuressa olevien moduulien eteen pitää muistaa lisätä `./` Huomaa Unix-tyyppinen hakemistoerotin.
 
