@@ -10,10 +10,17 @@ Visual Studio Codea varten on useita eri laajennuksia, jotka mahdollistavat auto
 
 ![Jest-laajennus](https://github.com/50904/AutosovellusRaseko/blob/development/docs/Pictures/JestTestausVSCode.png)
 
-# Testien kirjoittaminen
-Testit kirjoitetaan testitedostoihin . Perinteisesti Jest-kirjastossa on tehty oma teksti kullekkin testattavalle luokalle tai funktioille. Nykyisin kirjasto mahdollistaa useamman testin tallentamisen samaan testitiedostoon. Jotta testaussovellukset löytyvät testit, ne on nimettävä oikealla tavalla
 Testien tila näkyy myös ikkunan alareunan tilarivillä.
 
-
 ![Jest-laajennuksen statustiedot](https://github.com/50904/AutosovellusRaseko/blob/development/docs/Pictures/JestTestResults.png)
+
+# Testien kirjoittaminen
+Testit kirjoitetaan testitedostoihin . Perinteisesti Jest-kirjastossa on tehty oma teksti kullekkin testattavalle luokalle tai funktioille. Nykyisin kirjasto mahdollistaa useamman testin tallentamisen samaan testitiedostoon. Jotta testaussovellukset löytyvät testit, ne on nimettävä oikealla tavalla: `moduuli.test.js`. `moduuli` korvataan testattavan moduulin nimellä.
+
+Testausta varten moduulin luokat ja funktiot on julkaistava. Tämä tehdään moduulin lopussa olevalla komennolla `module.exports` Joskus joudutaan testausta varten julkaisemaan kirjastosta komponentteja, joita ei tarvitse normaalisti moduulia (kirjastoa) käyttäessä julkaista. Esim. testattessa moduulin `postgres-tools.js` toimintoja on julkaistava `pool -olio`, jotta Jest osaa suoritettua testit oikein.
+
+```javascript
+// TODO: Export all functions and the pool itself. Jest needs the pool to run tests
+module.exports = {pool, insertQuery, selectQuery, getFreeVehicles, getVehiclesInUse, getVehicleDetails, getVehicleDetails2, getDiary, runQueryWithValues, getLocationByReg, getVehicleData};
+```
 
