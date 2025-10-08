@@ -7,19 +7,21 @@ const pool = new Pool({user: 'websovellus',password: 'Q2werty7',host: '127.0.0.1
 
 Kättäjältä `websovellus` on seuraavat oikeudet tietokantaobjekteihin:
 
-| Objekti | Tyyppi | Oikeudet |
-|---|---|---|
-kaikki tietokannat | tietokanta | login
-ajossa | näkymä | select, reference (rx)
-vapaana | näkymä | select, reference (rx)
-ajopaivakirja | näkymä | select, reference (rx)
-autoittain | näkymä | select, reference (rx)
-autojen_tila | näkymä | select, reference (rx)
-aktiivinen_ajo | näkymä | select, reference (rx)
+| Objekti | Tyyppi | Oikeudet | Sovellus |
+|---|---|---|---|
+kaikki tietokannat | tietokanta | login | työpöytä
+ajossa | näkymä | select, reference (rx) | työpöytä
+vapaana | näkymä | select, reference (rx) | työpöytä
+ajopaivakirja | näkymä | select, reference (rx) | työpöytä, web
+autoittain | näkymä | select, reference (rx) | työpöytä, web
+autojen_tila | näkymä | select, reference (rx) | web
+aktiivinen_ajo | näkymä | select, reference (rx) | web
 
 
 Muihin tietokantaobjekteihin `websovellus`-roolilla ei ole oikeuksia.
 
+## Työpöytäsovelukseen näkymät
+Työpöytäsovellusten käyttämät näkymät on dokumentoitu [Autolainaus-hallinta -sovelluksen repositoriossa] https://github.com/TiViOpetus/Autolainaus_hallinta
 ## Web-sovelluksen näkymät
 Selainpohjaisista sovellusta ajatellen tietokantaan tehtiin uusia näkymiä. Niiden käyttämiseen luotiin uusi käyttäjärooli
 `websovellus`.
