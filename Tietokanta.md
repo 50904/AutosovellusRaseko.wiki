@@ -114,4 +114,5 @@ ALTER TABLE public.aktiivinen_ajo
 
 GRANT ALL ON TABLE public.aktiivinen_ajo TO postgres;
 GRANT SELECT, REFERENCES ON TABLE public.aktiivinen_ajo TO websovellus;
+
 ```
