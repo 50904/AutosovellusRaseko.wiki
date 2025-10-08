@@ -40,3 +40,51 @@ CREATE ROLE websovellus WITH
   NOBYPASSRLS
   ENCRYPTED PASSWORD 'SCRAM-SHA-256$4096:ORfDcXkLragaCfX79lJ3sQ==$l2ULk46oA/sg6ITZmGEBuZ0B6VmMFVAmhP2AIFpRVRc=:u79lxGmxQ1Tw8NFBPyfBlBbG2+Ykrj6RIAAC5yIv8Tw=';
 ```
+
+Autojen tilatiedon saamiseksi luotiin näkymä `autojen_tila`:
+
+```sql
+-- View: public.autojen_tila
+
+-- DROP VIEW public.autojen_tila;
+
+CREATE OR REPLACE VIEW public.autojen_tila
+ AS
+(
+         SELECT auto.rekisterinumero,
+            auto.merkki,
+            auto.malli,
+            auto.henkilomaara,
+            auto.automaatti,
+            'vapaana'::text AS status
+           FROM auto
+          WHERE auto.kaytettavissa = true
+        EXCEPT
+         SELECT auto.rekisterinumero,
+            auto.merkki,
+            auto.malli,
+            auto.henkilomaara,
+            auto.automaatti,
+            'vapaana'::text AS status
+           FROM auto
+             JOIN lainaus ON auto.rekisterinumero::text = lainaus.rekisterinumero::text
+          WHERE auto.kaytettavissa = true AND lainaus.palautusaika IS NULL
+) UNION
+ SELECT auto.rekisterinumero,
+    auto.merkki,
+    auto.malli,
+    auto.henkilomaara,
+    auto.automaatti,
+    'ajossa'::text AS status
+   FROM auto
+     JOIN lainaus ON auto.rekisterinumero::text = lainaus.rekisterinumero::text
+  WHERE auto.kaytettavissa = true AND lainaus.palautusaika IS NULL;
+
+ALTER TABLE public.autojen_tila
+    OWNER TO postgres;
+COMMENT ON VIEW public.autojen_tila
+    IS 'Autojen tilatiedot websovellusta varten';
+
+GRANT ALL ON TABLE public.autojen_tila TO postgres;
+GRANT SELECT, REFERENCES ON TABLE public.autojen_tila TO websovellus;
+```
