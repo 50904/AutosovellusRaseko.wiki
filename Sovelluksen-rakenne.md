@@ -1,5 +1,5 @@
 # Kirjastot
-Sovellus käyttää ulkoisia kirjastoina sekä joitakin itse luotuja kirjastoja.
+Sovellus käyttää ulkoisia kirjastoja sekä joitakin itse luotuja kirjastoja.
 
 ## Ulkoiset kirjastot
 Ulkoiset kirjastot ladataan **Node Package Manger**-komennoilla **NPM**-repositorioista. Sovellus käyttää seuraavia ulkoisija kirjastoista:
