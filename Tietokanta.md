@@ -25,7 +25,7 @@ Selainpohjaisista sovellusta ajatellen tietokantaan tehtiin uusia näkymiä. Nii
 `websovellus`.
 
 Käyttäjätunnus voidaan luoda seuraavalla komennolla:
-```psgl
+```sgl
 -- Role: websovellus
 -- DROP ROLE IF EXISTS websovellus;
 
