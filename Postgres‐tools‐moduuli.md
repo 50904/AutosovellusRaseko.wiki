@@ -25,3 +25,4 @@ Moduuliin on määritelty seuraavat funktiot. Funktioiden toiminta on kuvattu li
 
 `getLocationByReg` | Palauttaa `ajopaivakirja`-näkymästä auton tiedot rekisterinumeron perusteella
  
+Moduulia varten on luotu omat testit tiedostoon postgres-tools.test.js. Testaus vaatii pool-olion lisäämisen moduulin julkaistaviin elementteihin.
