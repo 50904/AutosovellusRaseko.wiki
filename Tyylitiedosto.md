@@ -47,3 +47,5 @@ Handlebars-tiedostossa voidaan valita elemenin luokka dynaamisesit sivun renderÃ
     </div>
 </body>
 ```
+
+EsimerkissÃ¤ ajoneuvon tila, joka on luettavissa `{{status}}`-muuttujasta, valitsee oikean tyylin luokan, kuten `.card-ajossa` tai `.card-vapaana` tai painkkeen tyylin `.ajossa-btn` tai `vapaana-btn`.
