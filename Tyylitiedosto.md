@@ -28,3 +28,22 @@ Koko sivua koskeva mediakysely määrittelee alle 600px leveiden näyttöjen toi
     } 
 }
 ```
+
+## Luokkien dynaaminen nvalinta
+Handlebars-tiedostossa voidaan valita elemenin luokka dynaamisesit sivun renderöitidatan perusteella. Tästä syystä osa luokkien nimistä on suomeksi. Tietokannasta saaatavan suomenkielisen tidon perusteella valitaan sopuva luokka tiedon näyttämiseen. Seuraavassa esimekissä on `vehiclelist.handlebars`-toedostossa tehtyjä tyyliasetksia:
+
+```handlebars
+<body>
+    <div class="card-group">
+        {{#each vehicleList}}
+        <div class="card"><img class="vehicle-image" src="/images/{{rekisterinumero}}.png" />
+            <div class="card-body">
+                <h4 class="card-title">{{rekisterinumero}}  <br>on {{status}}</h4>
+                <p class="card-text">{{merkki}} {{malli}}<br />henkilömäärä {{henkilomaara}}<br />automaatti {{automaatti}}</p>
+                <button class="{{status}}" type="button">Näytä</button>
+            </div>
+        </div>
+        {{/each}}
+    </div>
+</body>
+```
