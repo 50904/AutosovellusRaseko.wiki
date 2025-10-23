@@ -5,10 +5,10 @@ Sovelluksen tyylit on määritelty tiedostossa `styles.css`. Se Sijaitsee `publi
 ## Sivuston värit
 Sivujen elementeissä käytetään Rasekon graafisen ohjeistuksen mukaisia värejä.
 
+![Rasekon värit](https://github.com/50904/AutosovellusRaseko/blob/development/docs/Pictures/RasekoColors.png)
+
 ## CSS-luokat
 Tyylienmäärityksissä käytettävät luokat ilmenevät seuraavasta taulukosta.
-
-![Rasekon värit](https://github.com/50904/AutosovellusRaseko/blob/development/docs/Pictures/RasekoColors.png)
 
 | Luokka | Käyttötarkoitus |
 |---|---|
