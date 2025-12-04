@@ -16,6 +16,8 @@ ajopaivakirja | näkymä | select, reference (rx) | työpöytä, web
 autoittain | näkymä | select, reference (rx) | työpöytä, web
 autojen_tila | näkymä | select, reference (rx) | web
 aktiivinen_ajo | näkymä | select, reference (rx) | web
+web_autojen_tila | näkymä | selesct, reference (rx) | web
+webaktiivinen_ajo
 
 
 Muihin tietokantaobjekteihin `websovellus`-roolilla ei ole oikeuksia.
@@ -163,4 +165,27 @@ ALTER TABLE public.webkuljettajat
 
 GRANT ALL ON TABLE public.webkuljettajat TO postgres;
 GRANT SELECT ON TABLE public.webkuljettajat TO websovellus;
+```
+### Webaktiivinen_ajo näkymä
+
+```sql
+-- View: public.webaktiivinen_ajo
+
+-- DROP VIEW public.webaktiivinen_ajo;
+
+CREATE OR REPLACE VIEW public.webaktiivinen_ajo
+ AS
+ SELECT rekisterinumero,
+    (etunimi::text || ''::text) || sukunimi::text AS kuljettaja,
+    tarkoitus,
+    to_char(otto, 'YYYY-MM-DD HH24:MI:SS'::text) AS otto
+   FROM ajopaivakirja
+  WHERE palautus IS NULL;
+
+ALTER TABLE public.webaktiivinen_ajo
+    OWNER TO postgres;
+
+GRANT ALL ON TABLE public.webaktiivinen_ajo TO postgres;
+GRANT SELECT, REFERENCES ON TABLE public.webaktiivinen_ajo TO websovellus;
+
 ```
