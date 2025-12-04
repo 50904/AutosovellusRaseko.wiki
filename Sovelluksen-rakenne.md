@@ -23,7 +23,7 @@ postgres-tools | Tietokantaan liittyvät operaatitot
 # Projektin hakemistorakenne
 Projektia varten on luotu seuraava hakemistorakenne:
 
-<img width="305" height="698" alt="image" src="https://github.com/user-attachments/assets/7c981722-94b4-4a44-8df6-990ce435ae78" />
+https://github.com/Raision-seudun-koulutuskuntayhtyma/WebAuto/blob/dev-appframe/docs/pictures/Hakemistorakenne.drawio.png
 
 ## Juurihakemisto
 Projektin juurihakemistossa on pääohjelma `app.js` sekä itse tehdyt kirjastot sekä ulkoisten kirjastojen lataamiseen tarvittavat tiedostot. Tiedostojen nimet ja käyttötarkoitukset ilmenevät seuraavasta taulukosta.
