@@ -8,6 +8,8 @@ Ulkoiset kirjastot ladataan **Node Package Manger**-komennoilla **NPM**-reposito
 |---|---|---|
 Express | URL-reititys ja sivujen renderöinti | `npm install express`
 Express-handelbars | sivumallinne dynaamisen datan esittämiseen | `npm install express-handlebars`
+Express-session | Evästeet istuntotietojen tallentamiseen | `npm install express-session`
+dotenv | Ympäristömuuttujien käsittely | `npm install dotenv`
 pg | PostgreSQL-tietokantojen käyttäminen | `npm install pg`
 pg-pool | Useiden samanaikaisten yhteyksien tuki tietokantayhteyksien tuki | `npm install pg-pool`
 
