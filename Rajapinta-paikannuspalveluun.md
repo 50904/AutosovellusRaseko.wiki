@@ -1,3 +1,3 @@
 Rasekon hankkiman palvelun rajapintakuvaukset löytyvät [paikannussovelluksen dokumentaatiosta](https://app.paikannin.com/public/docs)
 
-Vanhoja esimerkkejä ulkoisten rajapintojen käyttämisestä Node.js-sovelluksesta löytyy... 
+Vanhoja esimerkkejä ulkoisten rajapintojen käyttämisestä Node.js-sovelluksesta löytyy [tämän repositorion esimerkeistä](https://github.com/TiViOpetus/NodeHarjoituksia)
