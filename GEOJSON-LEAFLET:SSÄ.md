@@ -20,3 +20,52 @@ var geojsonFeature = {
     }
 };
 ```
+
+GeoJSON-kerros
+GeoJSON-objektit lisätään karttaan GeoJSON-kerroksen kautta. Sen luomiseen ja lisäämiseen karttaan voimme käyttää seuraavaa koodia:
+
+```JSON
+L.geoJSON(geojsonFeature).addTo(map);
+```
+
+GeoJSON-objektit voidaan välittää myös kelvollisten GeoJSON-objektien taulukkona.
+
+```JSON
+var myLines = [{
+    "type": "LineString",
+    "coordinates": [[-100, 40], [-105, 45], [-110, 55]]
+}, {
+    "type": "LineString",
+    "coordinates": [[-105, 40], [-110, 45], [-115, 55]]
+}];
+```
+Vaihtoehtoisesti voisimme luoda tyhjän GeoJSON-tason ja liittää sen muuttujaan, jotta voimme lisätä siihen myöhemmin lisää ominaisuuksia.
+
+```JSON
+var myLayer = L.geoJSON().addTo(map);
+myLayer.addData(geojsonFeature);
+```
+
+Asetukset
+tyyli
+Tyyli-asetusta voidaan käyttää ominaisuuksien tyylittämiseen kahdella eri tavalla. Ensinnäkin voimme välittää yksinkertaisen objektin, joka muotoilee kaikki polut (murtoviivat ja monikulmiot) samalla tavalla:
+
+```JSON
+var myLines = [{
+    "type": "LineString",
+    "coordinates": [[-100, 40], [-105, 45], [-110, 55]]
+}, {
+    "type": "LineString",
+    "coordinates": [[-105, 40], [-110, 45], [-115, 55]]
+}];
+
+var myStyle = {
+    "color": "#ff7800",
+    "weight": 5,
+    "opacity": 0.65
+};
+
+L.geoJSON(myLines, {
+    style: myStyle
+}).addTo(map);
+```
