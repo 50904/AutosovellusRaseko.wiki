@@ -197,3 +197,10 @@ L.geoJSON(someFeatures, {
 }).addTo(map);
 ```
 Katso esimerkkisivulta yksityiskohtaisesti, mitä GeoJSON-tasolla on mahdollista tehdä.
+
+## Swagger UI
+[Linkki swaggerin sivuille, jossa käytetään paikannin.com esimerkkejä](https://app.paikannin.com/public/docs/ui/index.html#/url)
+
+Esimerkkien mukana voisi käyttää: /public/api/devices/location/{deviceId}/{startTime}/{endTime}
+
+### Paikannin.com REST API
