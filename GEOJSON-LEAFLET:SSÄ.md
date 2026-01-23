@@ -3,7 +3,7 @@ GeoJSON on erittäin suosittu tietomuoto monien paikkatietoteknologioiden ja -pa
 
 Tietoja GeoJSONista:
 
-GeoJSON on formaatti erilaisten maantieteellisten tietorakenteiden koodaamiseen. GeoJSON-objekti voi edustaa aluetta (geometria), paikallisesti rajattua kokonaisuutta (ominaisuus) tai ominaisuusluetteloa (ominaisuuskokoelma). GeoJSON tukee seuraavia geometriatyyppejä: piste, viivamerkkijono, monikulmio, monipiste, monilinjamerkkijono, monimonikulmio ja geometriakokoelma. GeoJSONin ominaisuudet sisältävät geometriaobjektin ja lisäominaisuuksia, ja ominaisuuskokoelma sisältää ominaisuuksien luettelon.
+GeoJSON on formaatti erilaisten maantieteellisten tietorakenteiden koodaamiseen. GeoJSON-objekti voi edustaa aluetta (geometria), paikallisesti rajattua kokonaisuutta (ominaisuus) tai ominaisuusluetteloa (ominaisuuskokoelma). GeoJSON tukee seuraavia geometriatyyppejä: piste, viivamerkkijono, monikulmio, monipiste, monilinjamerkkijono ja geometriakokoelma. GeoJSONin ominaisuudet sisältävät geometriaobjektin ja lisäominaisuuksia, ja ominaisuuskokoelma sisältää ominaisuuksien luettelon.
 Leaflet tukee kaikkia yllä olevia GeoJSON-tyyppejä, mutta ominaisuudet ja ominaisuuskokoelmat toimivat parhaiten, koska niiden avulla voit kuvata ominaisuuksia ominaisuusjoukolla. Voimme jopa käyttää näitä ominaisuuksia Leaflet-vektoreidemme muotoiluun. Tässä on esimerkki yksinkertaisesta GeoJSON-ominaisuudesta:
 
 ```JSON
