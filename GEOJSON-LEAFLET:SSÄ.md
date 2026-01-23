@@ -69,3 +69,131 @@ L.geoJSON(myLines, {
     style: myStyle
 }).addTo(map);
 ```
+Vaihtoehtoisesti voimme välittää funktion, joka muotoilee yksittäisiä ominaisuuksia niiden ominaisuuksien perusteella. Alla olevassa esimerkissä tarkistamme "party"-ominaisuuden ja muotoilemme polygonimme sen mukaisesti:
+
+```JSON
+var states = [{
+    "type": "Feature",
+    "properties": {"party": "Republican"},
+    "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+            [-104.05, 48.99],
+            [-97.22,  48.98],
+            [-96.58,  45.94],
+            [-104.03, 45.94],
+            [-104.05, 48.99]
+        ]]
+    }
+}, {
+    "type": "Feature",
+    "properties": {"party": "Democrat"},
+    "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+            [-109.05, 41.00],
+            [-102.06, 40.99],
+            [-102.03, 36.99],
+            [-109.04, 36.99],
+            [-109.05, 41.00]
+        ]]
+    }
+}];
+
+L.geoJSON(states, {
+    style: function(feature) {
+        switch (feature.properties.party) {
+            case 'Republican': return {color: "#ff0000"};
+            case 'Democrat':   return {color: "#0000ff"};
+        }
+    }
+}).addTo(map);
+```
+pointToLayer
+Pisteitä käsitellään eri tavalla kuin polylinejä ja polygoneja. Oletusarvoisesti GeoJSON-pisteille piirretään yksinkertaiset merkit. Voimme muuttaa tätä välittämällä pointToLayer-funktion GeoJSON-asetusobjektissa luotaessa GeoJSON-tasoa. Tälle funktiolle välitetään LatLng, ja sen pitäisi palauttaa ILayer-instanssi, tässä tapauksessa todennäköisesti Marker tai CircleMarker.
+
+Tässä käytämme pointToLayer-optiota CircleMarkerin luomiseen:
+
+```JSON
+var geojsonMarkerOptions = {
+    radius: 8,
+    fillColor: "#ff7800",
+    color: "#000",
+    weight: 1,
+    opacity: 1,
+    fillOpacity: 0.8
+};
+
+L.geoJSON(someGeojsonFeature, {
+    pointToLayer: function (feature, latlng) {
+        return L.circleMarker(latlng, geojsonMarkerOptions);
+    }
+}).addTo(map);
+```
+
+Voisimme myös asettaa tyyliominaisuuden tässä esimerkissä — Leaflet on tarpeeksi älykäs soveltamaan tyylejä GeoJSON-pisteisiin, jos luot vektorikerroksen, kuten ympyrän, pointToLayer-funktion sisään.
+
+onEachFeature
+onEachFeature-vaihtoehto on funktio, jota kutsutaan jokaiselle ominaisuudelle ennen sen lisäämistä GeoJSON-tasolle. Yleinen syy tämän vaihtoehdon käyttöön on ponnahdusikkunan liittäminen ominaisuuksiin, kun niitä napsautetaan.
+
+```JSON
+function onEachFeature(feature, layer) {
+    // does this feature have a property named popupContent?
+    if (feature.properties && feature.properties.popupContent) {
+        layer.bindPopup(feature.properties.popupContent);
+    }
+}
+
+var geojsonFeature = {
+    "type": "Feature",
+    "properties": {
+        "name": "Coors Field",
+        "amenity": "Baseball Stadium",
+        "popupContent": "This is where the Rockies play!"
+    },
+    "geometry": {
+        "type": "Point",
+        "coordinates": [-104.99404, 39.75621]
+    }
+};
+
+L.geoJSON(geojsonFeature, {
+    onEachFeature: onEachFeature
+}).addTo(map);
+```
+
+suodatin
+Suodatin-vaihtoehtoa voidaan käyttää GeoJSON-ominaisuuksien näkyvyyden hallintaan. Tämän saavuttamiseksi välitämme funktion suodatinvaihtoehtona. Tätä funktiota kutsutaan jokaiselle GeoJSON-tason ominaisuudelle, ja sille välitetään ominaisuus ja taso. Voit sitten käyttää ominaisuuden ominaisuuksien arvoja näkyvyyden hallintaan palauttamalla arvon true tai false.
+
+Alla olevassa esimerkissä "Busch Field" ei näytetä kartalla.
+
+```JSON
+var someFeatures = [{
+    "type": "Feature",
+    "properties": {
+        "name": "Coors Field",
+        "show_on_map": true
+    },
+    "geometry": {
+        "type": "Point",
+        "coordinates": [-104.99404, 39.75621]
+    }
+}, {
+    "type": "Feature",
+    "properties": {
+        "name": "Busch Field",
+        "show_on_map": false
+    },
+    "geometry": {
+        "type": "Point",
+        "coordinates": [-104.98404, 39.74621]
+    }
+}];
+
+L.geoJSON(someFeatures, {
+    filter: function(feature, layer) {
+        return feature.properties.show_on_map;
+    }
+}).addTo(map);
+```
+Katso esimerkkisivulta yksityiskohtaisesti, mitä GeoJSON-tasolla on mahdollista tehdä.
