@@ -207,4 +207,144 @@ Esimerkkien mukana voisi käyttää: /public/api/devices/location/{deviceId}/{st
 
 <img width="1435" height="721" alt="Screenshot 2026-01-23 113418" src="https://github.com/user-attachments/assets/a9e31cc3-7884-420d-86fc-694dcc843fc2" />
 
+Esimerkki koodi, joka sisältää kaikki atribuutit: 
+
+```JSON
+{
+  "device": {
+    "id": 12345,
+    "name": "...",
+    "description": "...",
+    "serialNumber": "...",
+    "imei": "...",
+    "model": "...",
+    "odometer": 12345,
+    "timeCounterInfo": {
+      "totalChannel1": 12345,
+      "totalChannel2": 12345,
+      "totalChannel3": 12345,
+      "totalChannel4": 12345,
+      "diffChannel1": 12345,
+      "diffChannel2": 12345,
+      "diffChannel3": 12345,
+      "diffChannel4": 12345,
+      "diffLimitChannel1": 12345,
+      "diffLimitChannel2": 12345,
+      "diffLimitChannel3": 12345,
+      "diffLimitChannel4": 12345
+    },
+    "ioChannels": [
+      {
+        "id": 12345,
+        "name": "...",
+        "enabled": true
+      },
+      {
+        "id": 12345,
+        "name": "...",
+        "enabled": true
+      }
+    ],
+    "remainingBatteryCapacityPercentage": 12345,
+    "remainingFuelLitres": 12345,
+    "remainingFuelKg": 12345,
+    "remainingElectricBatteryPercentage": 12345,
+    "faultCodes": "...",
+    "deviceGroups": [
+      {
+        "id": 12345,
+        "name": "...",
+        "contactName": "...",
+        "contactEmail": "...",
+        "contactGsm": "...",
+        "parent": {},
+        "children": [
+          {},
+          {}
+        ],
+        "depth": 12345
+      },
+      {
+        "id": 12345,
+        "name": "...",
+        "contactName": "...",
+        "contactEmail": "...",
+        "contactGsm": "...",
+        "parent": {},
+        "children": [
+          {},
+          {}
+        ],
+        "depth": 12345
+      }
+    ],
+    "fleetManagementFields": {
+      "averageFuelConsumption": "...",
+      "contacts": "...",
+      "costCenter": "...",
+      "co2": "...",
+      "engine": "...",
+      "freeDescription": "...",
+      "freeText": "...",
+      "fuelType": "...",
+      "standardDriver": "...",
+      "licensePlate": "...",
+      "make": "...",
+      "mass": "...",
+      "model": "...",
+      "registrationDate": "...",
+      "vehicleEmissionCalculationType": "...",
+      "vehicleManager": "...",
+      "vehicleResponsible": "...",
+      "vehicleType": "...",
+      "vin": "..."
+    }
+  },
+  "locations": [
+    {
+      "lat": 12345,
+      "lon": 12345,
+      "speed": 12345,
+      "heading": 12345,
+      "altitude": 12345,
+      "timestamp": 12345,
+      "timest": "...",
+      "namedLocations": [
+        {
+          "id": 12345,
+          "name": "...",
+          "active": true
+        },
+        {
+          "id": 12345,
+          "name": "...",
+          "active": true
+        }
+      ]
+    },
+    {
+      "lat": 12345,
+      "lon": 12345,
+      "speed": 12345,
+      "heading": 12345,
+      "altitude": 12345,
+      "timestamp": 12345,
+      "timest": "...",
+      "namedLocations": [
+        {
+          "id": 12345,
+          "name": "...",
+          "active": true
+        },
+        {
+          "id": 12345,
+          "name": "...",
+          "active": true
+        }
+      ]
+    }
+  ]
+}
+```
+
 ### Paikannin.com REST API
