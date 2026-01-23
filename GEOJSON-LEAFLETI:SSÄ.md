@@ -203,4 +203,8 @@ Katso esimerkkisivulta yksityiskohtaisesti, mitä GeoJSON-tasolla on mahdollista
 
 Esimerkkien mukana voisi käyttää: /public/api/devices/location/{deviceId}/{startTime}/{endTime}
 
+<img width="1431" height="721" alt="Screenshot 2026-01-23 113228" src="https://github.com/user-attachments/assets/a1df8705-a2fa-4e97-801b-1bbe1a8ad423" />
+
+<img width="1435" height="721" alt="Screenshot 2026-01-23 113418" src="https://github.com/user-attachments/assets/a9e31cc3-7884-420d-86fc-694dcc843fc2" />
+
 ### Paikannin.com REST API
