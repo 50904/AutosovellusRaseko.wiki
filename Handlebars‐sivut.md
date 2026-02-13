@@ -5,8 +5,10 @@ Sovelluksen sivut on tallennettu `view`-hakemistoon. Sivuissa on HTML-dokumentin
 | Sivu | Tarkoitus | Dynaamisen datan avaimet |
 |---|---|---|
 `/` | Aloitussivu: kirjautuminen | `username`, `password`
-`/main` | Hoitaa elementtien asettelun | Body
+`/main` | Hoitaa elementtien asettelun | `{{{body}}}`
 `/menu` | Hampurilaismenu | `"/diary" = Ajopäiväkirjat`, `"/filterDiary" = Ajopäiväkirjahaku`, `"/vehiclelist" = Autojen tila`, `"/diaryTax" = Verottajan tiedot`, `"/signOut" = Kirjaudu ulos`
+`/diary` | Kaikkien autojen ajopäiväkirjat yhdessä taulukossa | Tulosjoukko: `diaryData`. Sarakkeet ks.[tietokantadokumentaatio](url)
+`/diaryTax`| Ajotiedot verottajalle | `Auto = rekisterinumero`, `Otettu = lainaus`, `Palautettu = palautus`, `Hetu = hetu`, `Etunimi = etunimi`, `Sukunimi = sukunimi`, `Tarkoitus = tarkoitus`, `Mistä = mista`, `Mihin = mihin`, `km = km`, `MM alussa = mma`, `MM lopussa = mml`, `Ajossa = ajossa`, `Seisonnassa = seisonnassa`.
+`filterdiary` | Ajopäiväkirjan suodattaminen | `Rekisteri`, `Ajontarkoitus`, `Kuljettaja`, `Alkaen`, `Päättyen` 
 `/vehicles` | Luettelo ajoneuvoista ja niiden tila | Tulosjoukko: `vehicleList`, Sarakkeet: `rekisterinumero`, `merkki`, `malli`, `paikkoja`, `automaatti` ja `status`.
 `/vehicleDetail` | Yksittäisen ajossa olevan auton tiedot | Sarakkeet: `rekisterinumero`, `kuljettaja`, `tarkoitus`,`lähto`.
-`/diary` | Kaikkien autojen ajopäiväkirjat yhdessä taulukossa | Tulosjoukko: `diaryData`. Sarakkeet ks.[tietokantadokumentaatio](url)
