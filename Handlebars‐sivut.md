@@ -14,5 +14,6 @@ Sovelluksen sivut on tallennettu `view`-hakemistoon. Sivuissa on HTML-dokumentin
 `index` | Sivu sisäänkirjatumiseen | `Sähköpostiosoite`, `Salasana`
 `invalidPassword` | Salasana virheellinen | `Palaa takaisin kirjautumissivulle, jos olet unohtanut salasanasi, saat sen opettajaltasi`, `Kirjaudu`
 `invalidUserName` | Käyttäjätunnus virheellinen | `Virheellinen käyttäjätunnus`, `Sägköpostia ei löydy, tarkista kirjoitusasu`, `Kirjaudu`
+`notAuthorized` | Ei oikeuksia tämän sivun käyttöön | `Sinulla ei ole oikeuksia tämän sivun käyttämiseen`
 `/vehicles` | Luettelo ajoneuvoista ja niiden tila | Tulosjoukko: `vehicleList`, Sarakkeet: `rekisterinumero`, `merkki`, `malli`, `paikkoja`, `automaatti` ja `status`.
 `/vehicleDetail` | Yksittäisen ajossa olevan auton tiedot | Sarakkeet: `rekisterinumero`, `kuljettaja`, `tarkoitus`,`lähto`.
