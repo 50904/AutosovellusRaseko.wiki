@@ -18,5 +18,7 @@ Sovelluksen sivut on tallennettu `view`-hakemistoon. Sivuissa on HTML-dokumentin
 `notSignedIn` | Et ole kirjautunut sisään | `Sovelluksen käyttäminen vaatii tunnistautumista`, `Kirjaudu sisään sähköpostiosoitteellasi`, `Kirjaudu`
 `signOutError` | Et ole kirjautunut tai istuntosi on vanhentunut | `Jos haluat vielä jatkaa sovelluksen käyttöä, kirjaudu uudelleen`, `Kirjaudu`
 `signOutSuccess` | Ulos kirjautuminen onnistui | `Olet kirjautunut ulos ajoneuvohallintasovelluksesta`, `Kiitos käynnistä, tervetuloa uudelleen`, `Kirjaudu uudelleen`
+`/vehicleDetails` | Yksittäisen ajossa olevan auton tiedot | Sarakkeet: `rekisterinumero`, `kuljettaja`, `tarkoitus`,`lähto`.
+`/`vehicleDiary` | Auton kaikki ajot | `Nimi`, `Tarkoitus`, `Otettu`, `Palautettu`
 `/vehicles` | Luettelo ajoneuvoista ja niiden tila | Tulosjoukko: `vehicleList`, Sarakkeet: `rekisterinumero`, `merkki`, `malli`, `paikkoja`, `automaatti` ja `status`.
-`/vehicleDetail` | Yksittäisen ajossa olevan auton tiedot | Sarakkeet: `rekisterinumero`, `kuljettaja`, `tarkoitus`,`lähto`.
+
