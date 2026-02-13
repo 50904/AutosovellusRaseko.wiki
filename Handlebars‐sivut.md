@@ -17,5 +17,6 @@ Sovelluksen sivut on tallennettu `view`-hakemistoon. Sivuissa on HTML-dokumentin
 `notAuthorized` | Ei oikeuksia tämän sivun käyttöön | `Sinulla ei ole oikeuksia tämän sivun käyttämiseen`
 `notSignedIn` | Et ole kirjautunut sisään | `Sovelluksen käyttäminen vaatii tunnistautumista`, `Kirjaudu sisään sähköpostiosoitteellasi`, `Kirjaudu`
 `signOutError` | Et ole kirjautunut tai istuntosi on vanhentunut | `Jos haluat vielä jatkaa sovelluksen käyttöä, kirjaudu uudelleen`, `Kirjaudu`
+`signOutSuccess` | Ulos kirjautuminen onnistui | 
 `/vehicles` | Luettelo ajoneuvoista ja niiden tila | Tulosjoukko: `vehicleList`, Sarakkeet: `rekisterinumero`, `merkki`, `malli`, `paikkoja`, `automaatti` ja `status`.
 `/vehicleDetail` | Yksittäisen ajossa olevan auton tiedot | Sarakkeet: `rekisterinumero`, `kuljettaja`, `tarkoitus`,`lähto`.
