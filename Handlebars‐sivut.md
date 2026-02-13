@@ -13,5 +13,6 @@ Sovelluksen sivut on tallennettu `view`-hakemistoon. Sivuissa on HTML-dokumentin
 `filteredDiary` | Hakuehdot täyttävät ajot | `Rekisterinumero`, `Nimi`, `Tarkoitus`, `Otettu`, `Palutettu` 
 `index` | Sivu sisäänkirjatumiseen | `Sähköpostiosoite`, `Salasana`
 `invalidPassword` | Salasana virheellinen | `Palaa takaisin kirjautumissivulle, jos olet unohtanut salasanasi, saat sen opettajaltasi`, `Kirjaudu`
+`invalidUserName` | Käyttäjätunnus virheellinen | `Virheellinen käyttäjätunnus`, `Sägköpostia ei löydy, tarkista kirjoitusasu`, `Kirjaudu`
 `/vehicles` | Luettelo ajoneuvoista ja niiden tila | Tulosjoukko: `vehicleList`, Sarakkeet: `rekisterinumero`, `merkki`, `malli`, `paikkoja`, `automaatti` ja `status`.
 `/vehicleDetail` | Yksittäisen ajossa olevan auton tiedot | Sarakkeet: `rekisterinumero`, `kuljettaja`, `tarkoitus`,`lähto`.
