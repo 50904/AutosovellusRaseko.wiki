@@ -107,6 +107,9 @@ Ajoneuvojen paikannustiedot saadaan `app.paikannin.com`-osoitteesta API-kutsujen
 
 Järjestelmässä käytetään API-kutsuja. Selainkäyttäjä saa omalta sovelluspalvelimelta dataa rajapinnan (Application Interface, API) kautta. Oma pelvelin puolestaan hakee ajoneuvojen sijaintitietoja **paikannin.com**-palvelun rajapinnan kautta. Sen käyttämiseen tarvitaan erillinen avain (API-key), joka on vain oman palvelimen käytössä. Sitä ei milloinkaan paljasteta selainsoveluksessa. Toimintaperiaate ilmenee seuraavasta kaaviosta:
  
+<img width="491" height="241" alt="image" src="https://github.com/user-attachments/assets/b3fb1952-818e-4ae6-88e9-28f95a4b92c8" />
+
+
 Autolainaus-sovelluksen palvelimella on omat URL-osoitteet API-kutsujen tekemistä varten. Käyttäjän selain hakee auton paikkatiedot `.handlebars`-tiedostoon upotetun skriptin perusteella oman palvelimen kautta. Auton paikantamiseen ja kartan piirtämiseen tarvittava koodi on seuraava:
 
 ```handlebars
