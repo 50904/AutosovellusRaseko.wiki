@@ -215,7 +215,7 @@ headers = {
     "Authorization": "Bearer YOUR_API_KEY"
 }
 
-# Tallenetaan GET memthodin data response muuttujaan
+# Tallenetaan GET metodi data response muuttujaan
 response = requests.get(url, headers=headers)
 
 # Tulostetaan response JSON muodossa.
