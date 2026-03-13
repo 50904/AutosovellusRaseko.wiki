@@ -176,6 +176,9 @@ Silloin kun palvelin hakee dynaamisesti tiedot toiselta palvelimelta, URL-reitit
 
 # Paikannin-palvelun käyttäminen Requests-kirjaston avulla
 
+**Requests** on kirjasto, jonka avulla Python-sovellus pystyy hakemaan dataa Web-palveluista. Seuraavassa koodikatkelmassa on esmerkki kirjaston käyttämiseen, Kirjasto asennetaan komennolla pip install requests.
+
+
 ```Python
 import requests
 
