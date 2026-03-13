@@ -148,18 +148,28 @@ Autolainaus-sovelluksen palvelimella on omat URL-osoitteet API-kutsujen tekemist
                 loadJsonData();
             </script>
 ```
+Palvelinsovelluksen `app.js`-tiedostossa on URL-reititys, joka palauttaa tarvittavat tiedot. Seuraavassa esimerkissä annetaan esimerkkinä kiinteät paikkatiedot:
 
-Pythonissa ei ole sisäänrakennettua fetch()-funktiota kuten JavaScriptissä, mutta sitä voi käyttää esim. kirjastolla Python-Fetch tai muilla vastaavilla toteutuksilla. Selitys
+```javascript
+app.get('/api/vehiclePositionData', (req, res) => {
 
-- fetch() tekee HTTP-pyynnön palveluun
-- headers sisältää API-avaimen
-- response.json() muuttaa palvelun palauttaman JSON-datan Python-rakenteeksi
+    register = req.query.register
+    console.log(register)
+
+    // Example data as JavaScript object from external source
+    let data = {lat: 60.4786,
+                lon: 22.1636,
+                register: register
+    }
+
+    // Convert data to JSON 
+    let jsonData = JSON.stringify(data)
+    
+    // Send JSON-data as response
+    res.json(jsonData);
+})
+```
 
 # Paikannin-palvelun käyttäminen Requests-kirjaston avulla
 
-Yleisin ja suositelluin HTTP-kirjasto Pythonissa on Requests.
-Selitys
--requests.get() tekee HTTP GET -pyynnön
--headers-sanakirjaan lisätään API-avain
--response.json() palauttaa datan Python-muodoss
--status_code tarkistaa onnistuiko pyyntö
+
