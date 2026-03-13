@@ -170,6 +170,10 @@ app.get('/api/vehiclePositionData', (req, res) => {
 })
 ```
 
+Silloin kun palvelin hakee dynaamisesti tiedot toiselta palvelimelta, URL-reititys käyttää `fetch`-funktiota lukeakseen tiedot paikannin.com:n API-kutsujen avulla. Ne on suojattu API-avaimella, joka on lisättävä API-kutsun otsaketietoihin (HTTP header).
+
+
+
 # Paikannin-palvelun käyttäminen Requests-kirjaston avulla
 
 
