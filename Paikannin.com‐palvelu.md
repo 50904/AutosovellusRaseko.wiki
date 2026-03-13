@@ -108,9 +108,10 @@ Ajoneuvojen paikannustiedot saadaan `app.paikannin.com`-osoitteesta API-kutsujen
 Autolainaus-sovelluksen palvelimella on omat URL-osoitteet API-kutsujen tekemistä varten. Käyttäjän selain hakee auton paikkatiedot `.handlebars`-tiedostoon upotetun skriptin perusteella oman palvelimen kautta. Auton paikantamiseen ja kartan piirtämiseen tarvittava koodi on seuraava:
 
 ```handlebars
-<script>
+             <script>
                 // Async funktion to get data from server API
                 const loadJsonData = async() => {
+                     
                     let queryRegister = document.getElementById('register').innerHTML;
                     let apicall = 'api/vehiclePositionData?register=' + queryRegister;
                    
