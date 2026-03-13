@@ -105,4 +105,17 @@ Ajoneuvojen paikannustiedot saadaan `app.paikannin.com`-osoitteesta API-kutsujen
 
 # Paikannin-palvelun käyttäminen Fetch-kirjasto avulla 
 
+Pythonissa ei ole sisäänrakennettua fetch()-funktiota kuten JavaScriptissä, mutta sitä voi käyttää esim. kirjastolla Python-Fetch tai muilla vastaavilla toteutuksilla. Selitys
+
+- fetch() tekee HTTP-pyynnön palveluun
+- headers sisältää API-avaimen
+- response.json() muuttaa palvelun palauttaman JSON-datan Python-rakenteeksi
+
 # Paikannin-palvelun käyttäminen Requests-kirjaston avulla
+
+Yleisin ja suositelluin HTTP-kirjasto Pythonissa on Requests.
+Selitys
+-requests.get() tekee HTTP GET -pyynnön
+-headers-sanakirjaan lisätään API-avain
+-response.json() palauttaa datan Python-muodoss
+-status_code tarkistaa onnistuiko pyyntö
