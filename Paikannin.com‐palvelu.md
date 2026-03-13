@@ -105,6 +105,49 @@ Ajoneuvojen paikannustiedot saadaan `app.paikannin.com`-osoitteesta API-kutsujen
 
 # Paikannin-palvelun käyttäminen Fetch-kirjasto avulla 
 
+Autolainaus-sovelluksen palvelimella on omat URL-osoitteet API-kutsujen tekemistä varten. Käyttäjän selain hakee auton paikkatiedot `.handlebars`-tiedostoon upotetun skriptin perusteella oman palvelimen kautta. Auton paikantamiseen ja kartan piirtämiseen tarvittava koodi on seuraava:
+
+```handlebars
+<script>
+                // Async funktion to get data from server API
+                const loadJsonData = async() => {
+                    let queryRegister = document.getElementById('register').innerHTML;
+                    let apicall = 'api/vehiclePositionData?register=' + queryRegister;
+                   
+                    // Use function to get data from server API                   
+                    const response = await fetch(apicall);
+                    const jsonData = await response.json();
+
+                    // Convert it back to object
+                    const data = await JSON.parse(jsonData);
+
+                    // Get individual properties
+                    let latitude = data.lat;
+                    let longitude = data.lon;
+                    let register = data.rekister;
+
+                    // Initialize the map and set its view to the specified coordinates and zoom level
+                    let rasekomap = L.map('mapid').setView([latitude, longitude], 16);
+
+                    // Add a tile layer to the map (OpenStreetMap tiles)
+                    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                        attribution: 'Map data © <a href="https://openstreetmap.org">OpenStreetMap</a> contributors',
+                        maxZoom: 19,
+                    }).addTo(rasekomap);
+
+                    // Add a marker at the specified coordinates
+                    let marker = L.marker([latitude, longitude]).addTo(rasekomap);
+
+                    // Set the popup text
+                    let info = dokument.getElementById('register').innetHTML
+                    marker.bindPopup(info)
+                }
+
+                // Call the function 
+                loadJsonData();
+            </script>
+```
+
 Pythonissa ei ole sisäänrakennettua fetch()-funktiota kuten JavaScriptissä, mutta sitä voi käyttää esim. kirjastolla Python-Fetch tai muilla vastaavilla toteutuksilla. Selitys
 
 - fetch() tekee HTTP-pyynnön palveluun
