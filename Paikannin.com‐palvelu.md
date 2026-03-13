@@ -176,4 +176,21 @@ Silloin kun palvelin hakee dynaamisesti tiedot toiselta palvelimelta, URL-reitit
 
 # Paikannin-palvelun käyttäminen Requests-kirjaston avulla
 
+```Python
+import requests
+
+# Vaadittu URL
+url = "https://api.example.com/data"
+
+# Headerin käyttö 
+headers = {
+    "Authorization": "Bearer YOUR_API_KEY"
+}
+
+# Tallenetaan GET memthodin data response muuttujaan
+response = requests.get(url, headers=headers)
+
+# Tulostetaan response JSON muodossa.
+print(response.json())
+```
 
