@@ -102,3 +102,7 @@ Ajoneuvojen paikannustiedot saadaan `app.paikannin.com`-osoitteesta API-kutsujen
   }
 ]
 ```
+
+# Paikannin-palvelun käyttäminen Fetch-kirjasto avulla 
+
+# Paikannin-palvelun käyttäminen Requests-kirjaston avulla
