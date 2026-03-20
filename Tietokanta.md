@@ -218,3 +218,5 @@ ALTER TABLE public.webajopaivakirja
 GRANT ALL ON TABLE public.webajopaivakirja TO postgres;
 GRANT SELECT, REFERENCES ON TABLE public.webajopaivakirja TO websovellus;
 ```
+
+> ⚠️ Taulujen tekstikenttien tietotyyppinä on character varying. Kentästä luetaan sovelluksen vain ne merkit, mitä on käytetty. Jos tietyypiksi vailitaan character, myös sovellukseen tulevat  myös täytemerkit (padding). Esim. rooli opiskelija on `opiskelija       `. siitä on poistettava lopussa olevat tyhjät, jotta voidaan tehdä vertailu tyylin `if userRole == 'opiskelija'`.
