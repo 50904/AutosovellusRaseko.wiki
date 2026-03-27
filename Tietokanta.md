@@ -23,6 +23,7 @@ webkuljettajat | näkymä | select, reference (rx) | web
 webrekisteri | näkymä | select, reference (rx) | web
 webtarkoitus | näkymä | select, reference (rx) | web
 webuser | taulu | select, reference (rx) | web
+paikkatieto | taulu | select, insert, reference (rwx) | työpöytä | Web
 
 
 Muihin tietokantaobjekteihin `websovellus`-roolilla ei ole oikeuksia.
@@ -247,3 +248,27 @@ GRANT SELECT, REFERENCES ON TABLE public.webuser TO websovellus;
 ```
 
 > ⚠️ Taulujen tekstikenttien tietotyyppinä on character varying. Kentästä luetaan sovelluksen vain ne merkit, mitä on käytetty. Jos tietyypiksi vailitaan character, myös sovellukseen tulevat  myös täytemerkit (padding). Esim. rooli opiskelija on `opiskelija       `. siitä on poistettava lopussa olevat tyhjät, jotta voidaan tehdä vertailu tyylin `if user_role == 'opiskelija'`.
+
+### Paikkatieto
+
+```sql
+-- Table: public.paikkatieto
+
+-- DROP TABLE IF EXISTS public.paikkatieto;
+
+CREATE TABLE IF NOT EXISTS public.paikkatieto
+(
+    kirjaus_id integer NOT NULL,
+    device_id integer NOT NULL,
+    drive_start_timest character varying(30) NOT NULL,
+    drive_stop_timest character varying(30) NOT NULL,
+    route_start_position json NOT NULL,
+    route_stop_position json NOT NULL,
+    drive_start_odo integer NOT NULL,
+    drive_stop_odo integer NOT NULL,
+    CONSTRAINT paikkatieto_pkey PRIMARY KEY (kirjaus_id)
+);
+
+ALTER TABLE IF EXISTS public.paikkatieto
+    OWNER to postgres;
+```
