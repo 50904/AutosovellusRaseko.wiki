@@ -10,7 +10,7 @@ Sovelluksen sivut on tallenettu `views`-hakemistoon. Sivussa on HTML-dokumentin 
 `/invalidPassword` | Virheellinen salasana | `Palaa takaisin kirjautumissivulle, jos olet unohtanut salasanasi, saat sen opettajaltasi`
 `/invalidUserName` | Virheellinen käyttäjäätunnus | `Sähköpostia ei löydy, tarkista kirjoitusasu` |
 `/notAuthorized` | Ei oikeuksia tämän sivun käyttämiseen | `Sovelluksessa on erilaisia käyttäjärooleja eri käyttäjäryhmille. Käyttäjätunnuksesi ei anna oikeutta käyttää kaikkia sivuja` |
-`/notSignedIn` | Et ole kirjautunut sisään | `Sovelluksen käyttäminen vaatii tunnistautumisen`, ``
+`/notSignedIn` | Et ole kirjautunut sisään | `Sovelluksen käyttäminen vaatii tunnistautumisen` |
 `/filteredDiary` | Hakuehdot täyttävät ajot | Sisältää avainarvot: `rekisterinumero`, `nimi`, `tarkoitus`, `otettu`, `palautettu` |
 `/vehicleList` | Luettelo ajoneovoista ja niiden tila | Tulosjoukko: `vehicleList`. Sarakkeet: `rekisterinumero`, `merkki`, `malli`, `paikkoja`, `automaatti` ja `status`.
 `/vehicleDetail` | Yksittäisen ajossa olevan auton tiedot | Sarakkeet: `rekisterinumero`. `kuljettaja`, `tarkoitus`, `otto`.
