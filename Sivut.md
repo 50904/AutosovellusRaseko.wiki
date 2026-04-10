@@ -4,6 +4,7 @@ Sovelluksen sivut on tallenettu `views`-hakemistoon. Sivussa on HTML-dokumentin 
 | Sivu | Tarkoitus | Dynaamisen datan avaimet |
 |---|---|---|
 `/` | Aloitussivu: kirjautuminen | `username`, `password`
+`/diaryTax` | Ajoneuvojen tiedot verottajalle | Tiedot: `Auto`, `Otettu`, `Palautettu`, `Hetu`, `Etunimi`, `Sukunimi`, `Tarkoitus`, `Mistä`, `Mihin`, `km`, `MM alussa`, `MM lopussa, `Ajosssa (h), `Seisonnassa (h)` |
 `/vehicleList` | Luettelo ajoneovoista ja niiden tila | Tulosjoukko: `vehicleList`. Sarakkeet: `rekisterinumero`, `merkki`, `malli`, `paikkoja`, `automaatti` ja `status`.
 `/vehicleDetail` | Yksittäisen ajossa olevan auton tiedot | Sarakkeet: `rekisterinumero`. `kuljettaja`, `tarkoitus`, `otto`.
 `/diary` | Kaikkien autojen ajopäiväkirjat yhdessä taulukossa | Tulosjoukko: `diaryData`. Sarakkeet ks. [tietokantadokumentaatio](https://github.com/TiViOpetus/Autolainaus_hallinta/wiki/Yll%C3%A4pit%C3%A4jille#ajop%C3%A4iv%C3%A4kirja)
