@@ -15,7 +15,7 @@ Sovelluksen sivut on tallenettu `views`-hakemistoon. Sivussa on HTML-dokumentin 
 `/signOutSuccess` | Onnistunut uloskirjatuminen | `Olet kirjautunut ulos ajoneuvohallintasovelluksesta`|
 `/vehicleDetails` | Yksittäisen ajossa olevan auton tiedot | Sarakkeet: `rekisterinumero`. `kuljettaja`, `tarkoitus`, `otto`.
 `/vehicleDiary` | Valitsemasi ajoneuvopäiväkirja | Avainarvot: `nimi`, `tarkoitus`, `otettu`, `palautettu` |
-`/vehicleList` | Luettelo ajoneovoista ja niiden tila | Tulosjoukko: `vehicleList`. Sarakkeet: `rekisterinumero`, `merkki`, `malli`, `paikkoja`, `automaatti` ja `status`.
+`/vehicleList` | Luettelo ajoneovoista ja niiden tila | Tulosjoukko: `vehicleList`. Sarakkeet: `rekisterinumero`, `merkki`, `malli`, `henkilomaara`, `automaatti` ja `ajossa`|
 `/diary` | Kaikkien autojen ajopäiväkirjat yhdessä taulukossa | Tulosjoukko: `diaryData`. Sarakkeet ks. [tietokantadokumentaatio](https://github.com/TiViOpetus/Autolainaus_hallinta/wiki/Yll%C3%A4pit%C3%A4jille#ajop%C3%A4iv%C3%A4kirja)
 
 ## VehicleList
