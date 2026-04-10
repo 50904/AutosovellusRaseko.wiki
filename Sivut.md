@@ -5,7 +5,7 @@ Sovelluksen sivut on tallenettu `views`-hakemistoon. Sivussa on HTML-dokumentin 
 |---|---|---|
 `/` | Aloitussivu: kirjautuminen | `username`, `password`
 `/diaryTax` | Ajoneuvojen tiedot verottajalle | Tiedot: `rekisterinumero`, `lainaus`, `palautus`, `hetu`, `etunimi`, `sukunimi`, `tarkoitus`, `mista`, `mihin`, `km`, `mma`, `mml`, `ajossa`, `seisonnassa` |
-`/filterDiary` | Ajoneuvojen filtteröinti valikko | Sisältää avainarvot: `rekisterinumero`, `tarkoitus`, `nimi`, `alkaa`, `loppuu` |
+`/filteredDiary` | Hakuehdot täyttävät ajot | Sisältää avainarvot: `rekisterinumero`, `nimi`, `tarkoitus`, `otettu`, `palautettu` |
 `/index` | Sisäänkirjautuminen | `user: sähköpostisi`, `password: salasanasi` |
 `/invalidPassword` | Virheellinen salasana | `Palaa takaisin kirjautumissivulle, jos olet unohtanut salasanasi, saat sen opettajaltasi`
 `/invalidUserName` | Virheellinen käyttäjäätunnus | `Sähköpostia ei löydy, tarkista kirjoitusasu` |
@@ -13,9 +13,9 @@ Sovelluksen sivut on tallenettu `views`-hakemistoon. Sivussa on HTML-dokumentin 
 `/notSignedIn` | Et ole kirjautunut sisään | `Sovelluksen käyttäminen vaatii tunnistautumisen` |
 `/signOutError` | Vanhentunut istunto | `istunnon kesto on 30minuuttia`|
 `/signOutSuccess` | Onnistunut uloskirjatuminen | `Olet kirjautunut ulos ajoneuvohallintasovelluksesta`|
-`/filteredDiary` | Hakuehdot täyttävät ajot | Sisältää avainarvot: `rekisterinumero`, `nimi`, `tarkoitus`, `otettu`, `palautettu` |
+`/vehicleDetails` | Yksittäisen ajossa olevan auton tiedot | Sarakkeet: `rekisterinumero`. `kuljettaja`, `tarkoitus`, `otto`.
+`/vehicleDiary` | Valitsemasi ajoneuvopäiväkirja | Avainarvot: `nimi`, `tarkoitus`, `otettu`, `palautettu` |
 `/vehicleList` | Luettelo ajoneovoista ja niiden tila | Tulosjoukko: `vehicleList`. Sarakkeet: `rekisterinumero`, `merkki`, `malli`, `paikkoja`, `automaatti` ja `status`.
-`/vehicleDetail` | Yksittäisen ajossa olevan auton tiedot | Sarakkeet: `rekisterinumero`. `kuljettaja`, `tarkoitus`, `otto`.
 `/diary` | Kaikkien autojen ajopäiväkirjat yhdessä taulukossa | Tulosjoukko: `diaryData`. Sarakkeet ks. [tietokantadokumentaatio](https://github.com/TiViOpetus/Autolainaus_hallinta/wiki/Yll%C3%A4pit%C3%A4jille#ajop%C3%A4iv%C3%A4kirja)
 
 ## VehicleList
