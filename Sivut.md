@@ -4,7 +4,7 @@ Sovelluksen sivut on tallenettu `views`-hakemistoon. Sivussa on HTML-dokumentin 
 | Sivu | Tarkoitus | Dynaamisen datan avaimet |
 |---|---|---|
 `/` | Aloitussivu: kirjautuminen | `username`, `password`
-`/diaryTax` | Ajoneuvojen tiedot verottajalle | Tiedot: `Auto`, `Otettu`, `Palautettu`, `Hetu`, `Etunimi`, `Sukunimi`, `Tarkoitus`, `Mistä`, `Mihin`, `km`, `MM alussa`, `MM lopussa`, `Ajossa (h)`, `Seisonnassa (h)` |
+`/diaryTax` | Ajoneuvojen tiedot verottajalle | Tiedot: `rekisterinumero`, `lainaus`, `palautus`, `hetu`, `etunimi`, `sukunimi`, `tarkoitus`, `mista`, `mihin`, `km`, `mma`, `mml`, `ajossa`, `seisonnassa` |
 `/filterDiary` | Ajoneuvojen filtteröinti valikko | Sisältää avainarvot: `rekisterinumero`, `tarkoitus`, `nimi`, `alkaa`, `loppuu` |
 `/filteredDiary` | Hakuehdot täyttävät ajot | Sisältää avainarvot: `rekisterinumero`, `nimi`, `tarkoitus`, `otettu`, `palautettu` |
 `/vehicleList` | Luettelo ajoneovoista ja niiden tila | Tulosjoukko: `vehicleList`. Sarakkeet: `rekisterinumero`, `merkki`, `malli`, `paikkoja`, `automaatti` ja `status`.
